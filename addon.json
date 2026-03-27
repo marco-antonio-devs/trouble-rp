@@ -1,0 +1,13 @@
+{
+	"title" : "TroubleRP (T'RP) - ReMake",
+	"type"  : "gamemode",
+	"tags"  : [ "roleplay", "realism" ],
+	"ignore":
+	[
+		".git",
+		"*.geany",
+		"*.md",
+		"*.gitignore",
+		".vscode"
+	]
+}

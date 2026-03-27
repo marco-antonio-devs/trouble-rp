@@ -1,0 +1,9 @@
+"trouble-rp"
+{
+	"base"             "base"
+	"title"            "TroubleRP (T'RP)"
+	"maps"             "gm_silent_apartments"
+	"category"         "rp"
+	"menusystem"       "1"
+	"workshopid"       "3426396131"
+}
